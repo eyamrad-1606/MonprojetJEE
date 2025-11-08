@@ -11,7 +11,7 @@ import org.json.*;
 @WebServlet("/chatbot")
 public class ChatbotServlet extends HttpServlet {
 
-    private static final String API_KEY = "AIzaSyCEJ_PfBgPbf-lTJ4guzPYxWJCd31T6U7E"; // ⚠️ Ne jamais exposer publiquement
+    private static final String API_KEY = ""; // ⚠️ Ne jamais exposer publiquement
     private static final String ENDPOINT = "https://generativelanguage.googleapis.com/v1/models/gemini-1.5-flash:generateContent?key=" + API_KEY;
 
     @Override
